@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listar Alunos - SysDev</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo"><h3>SysDev</h3></div>
+        <nav class="menu">
+            <a href="dashboard.html">Início</a>
+            <a href="cadastro.html">Cadastrar Aluno</a>
+            <a href="listagem.html" class="ativo">Listar Alunos</a>
+            <a href="sobre.html">Sobre o Sistema</a>
+        </nav>
+        <button id="btnSair" class="btn-sair">Sair</button>
+    </aside>
+    <main class="conteudo">
+        <header><h1>Alunos Cadastrados</h1></header>
+        <div class="tabela-container">
+            <table>
+                <thead>
+                    <tr><th>Nome</th><th>RA</th><th>E-mail</th><th>Curso</th><th>Ação</th></tr>
+                </thead>
+                <tbody id="listaAlunos"></tbody>
+            </table>
+            <p id="semAlunos">Nenhum aluno cadastrado.</p>
+        </div>
+    </main>
+    <script src="listagem.js"></script>
+</body>
+</html>
